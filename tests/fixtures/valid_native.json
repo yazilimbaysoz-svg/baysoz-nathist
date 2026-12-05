@@ -1,0 +1,35 @@
+{
+  "attribution": "Baysöz Labs <baysozlabs@proton.me>",
+  "format": "baysoz.nathist/v1",
+  "bucket_layout": [1.0, 2.0, 4.0, 8.0],
+  "series": [
+    {
+      "name": "http_request_duration_seconds",
+      "labels": {"service": "checkout", "region": "eu-west"},
+      "samples": [
+        {
+          "timestamp": 1700000000,
+          "native": {
+            "schema": 0,
+            "zero_threshold": 0.0,
+            "zero_count": 0,
+            "count": 60,
+            "sum": 255.0,
+            "buckets": [[1.0, 2.0, 10], [2.0, 4.0, 20], [4.0, 8.0, 30]]
+          }
+        },
+        {
+          "timestamp": 1700000030,
+          "native": {
+            "schema": 0,
+            "zero_threshold": 0.0,
+            "zero_count": 0,
+            "count": 66,
+            "sum": 276.0,
+            "buckets": [[1.0, 2.0, 12], [2.0, 4.0, 22], [4.0, 8.0, 32]]
+          }
+        }
+      ]
+    }
+  ]
+}

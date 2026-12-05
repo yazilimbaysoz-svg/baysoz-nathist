@@ -1,0 +1,26 @@
+{
+  "attribution": "Baysöz Labs <baysozlabs@proton.me>",
+  "format": "baysoz.nathist/v1",
+  "series": [
+    {
+      "name": "broken_latency_seconds",
+      "samples": [
+        {
+          "native": {
+            "schema": 0,
+            "zero_threshold": 0.5,
+            "zero_count": 5,
+            "count": 100,
+            "sum": 1.0,
+            "buckets": [
+              [1.0, 3.0, 10],
+              [2.0, 4.0, 20],
+              [4.0, 8.0, 30],
+              [0.1, 0.9, 2]
+            ]
+          }
+        }
+      ]
+    }
+  ]
+}
