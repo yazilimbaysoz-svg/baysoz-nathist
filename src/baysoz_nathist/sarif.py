@@ -19,7 +19,7 @@ def _rule_descriptor(code: str, index: int) -> dict[str, Any]:
         "name": rule.name,
         "shortDescription": {"text": rule.short_description},
         "fullDescription": {"text": rule.full_description},
-        "helpUri": f"{REPOSITORY}/blob/main/docs/MARKET_RESEARCH.md#{rule.code.lower()}",
+        "helpUri": f"{REPOSITORY}/blob/main/docs/MARKET_RESEARCH.md#7-rules-and-rationale",
         "defaultConfiguration": {"level": rule.severity},
         "properties": {
             "tags": list(rule.tags),
